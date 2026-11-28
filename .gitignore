@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/
+data/processed/
+*.csv
+*.parquet
+
+# Reference repositories
+references/
+
+# Training outputs
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Security
+.env
+kaggle.json
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
