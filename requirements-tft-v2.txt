@@ -1,0 +1,2 @@
+# NeuralForecast's wheel declares its compatible torch, Lightning and pandas minimums.
+neuralforecast==3.4.0
